@@ -1,6 +1,6 @@
 # Requirements for parser
 cdsapi < 0.8
-numpy < 2.6
+numpy < 2.7
 # Required by xarray to process NetCDF files
 netcdf4 < 1.8
 xarray < 2026.13
